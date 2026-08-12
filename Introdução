@@ -1,0 +1,6 @@
+Rede convergente é a integração de varios serviços em uma unica estrutura logica e fisica, juntando serviços como audio, imagem, texto e video em um unico pacote por exemplo TCP/IP,
+Anteriormnente não era possivel pacotear tudo junto.
+
+QoS - QoS (Quality of Service) é o conjunto de técnica que garante que cada tipo de tráfego receba o tratamento adequado na rede, sem QoS, uma rede convergente simplesmente não funciona de forma eficiente.
+      QoS (Quality of Service) é quem define a qualidade para cada serviço definindo a prioridade de cada pacote, por exemplo QoS configurado para priorizar navegação na web ou jogos.
+      
